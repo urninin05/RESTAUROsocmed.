@@ -1,0 +1,158 @@
+body{
+    background-color: #A94064;
+    font-family: 'Calibri';
+}
+
+.registration-form{
+    background-color: #915F6D;
+    padding: 1em;
+    width:30%;
+    margin:2em auto;
+   
+}
+input{
+    display: block;
+    width:90%;
+    margin: .5em auto;
+    padding: .5em;
+    margin-top: .1em;
+    border-radius: 5px;
+    border: solid 1px antiquewhite;
+}
+label{
+    font-size: .8em;
+   
+}
+input [type='submit']{
+    background-color: #645341;
+    color: #B57281;
+}
+.navbar{
+    background-color: #ccadb2;
+    border-radius: 10px;
+}
+.right-nav {
+    text-align: right;
+    display: inline-block;
+    width: 40%;
+}
+.right-nav li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 1em;    
+}
+.right-nav li:hover{
+    background-color: #CC8899;
+}
+.right-nav li:active{
+    background-color:#ccadb2;
+}
+.left-nav{
+    text-align: left;
+    display: inline-block;
+    width: 50%;
+}
+.left-nav li{
+    list-style-type: none;
+    display: inline-block;
+    padding: 1em;
+}
+.left-nav li:hover{
+    background-color: #ccadb2;
+}
+.left-nav li:active{
+    background-color: #CC8899;
+}
+.logo{
+    background-image: url('world.png');
+    background-size: 75%;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 1em;
+}
+a{
+    text-decoration: none;
+    color: #00499c;
+}
+.title{
+    font-size: .8em;
+    font-weight: bold;
+    text-align: center;
+    color: #CC8899;
+}
+.alert{
+    font-size: 1.2em;
+    font-weight: bold;
+    text-align: center;
+    color: #CC8899;
+    
+}
+.container{
+    width:90%;
+    overflow: hidden;
+    position: relative;
+    margin: auto;
+    margin-top: 15px;
+    background-color: #E4D3DA;
+    min-height: 40vh;
+    border-radius: 9px;
+    
+    
+}
+.banner{
+    min-height: 20vh;
+    position: relative;
+    background-image: url('bannerq.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 9px;
+}
+.profile-pic{
+    background-color: #fbeff0;
+    background-size: cover;
+    width: 20vh;
+    height: 20vh;
+    border-radius: 100px;
+    position: absolute;
+    top: 10vh;
+    left: 10vh;
+    background-image: url('buttercup.jpg');
+}
+#name{
+    padding: 0px;
+    margin: 0px;
+    position: relative;
+    top: 15vh;
+    left: 33vh;
+    font-size: 2em;
+    color:#efecec;
+}
+.post-container{
+    width: 100%;
+    margin: auto;
+    margin-top: 10vh;
+    box-sizing: border-box;
+}
+#post{
+    width: 90%;
+    margin:  10px auto;
+    box-sizing: border-box;
+}
+#post-area{
+    width: 90%;
+    height: 1.5em;
+    resize: none;
+    border-radius: 9px;
+    
+}
+.account-post{
+    border: 0.2em solid;
+    border-color: #ccadb2;
+    margin: 0.5em;
+    padding: 0.3em;
+}
+.account-name{
+    font-weight: bold;
+}
+
